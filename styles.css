@@ -1,0 +1,82 @@
+:root {
+  color-scheme: dark;
+  --ink: #f8fbff;
+  --muted: #b8c7d9;
+  --panel: #111721;
+  --accent: #ffd35c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: linear-gradient(135deg, #111721, #2a4052);
+}
+
+.game-shell {
+  width: min(100vw, 1080px);
+  padding: clamp(12px, 3vw, 28px);
+}
+
+.hud,
+.controls {
+  max-width: 960px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hud {
+  padding: 10px 12px;
+  background: rgba(17, 23, 33, 0.9);
+  border: 4px solid #070b11;
+}
+
+.label {
+  display: block;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+strong {
+  font-size: 1.2rem;
+}
+
+button,
+a {
+  min-height: 38px;
+  padding: 8px 14px;
+  color: #111721;
+  font-weight: 900;
+  text-decoration: none;
+  background: var(--accent);
+  border: 0;
+  cursor: pointer;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  background: #18233a;
+  border: 5px solid #070b11;
+}
+
+.controls {
+  justify-content: center;
+  color: var(--muted);
+}
